@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Currently building LightDey and EDLTP. Learning frontend properly. Shipping small, useful tools.">
+  <rect width="1200" height="110" rx="14" fill="#E6F4EC"/>
+  <rect width="1200" height="110" rx="14" fill="none" stroke="#0B7A43" stroke-width="2"/>
+  <text x="42" y="48" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#0B5C32">Currently building LightDey + EDLTP</text>
+  <text x="42" y="84" font-family="Inter, Arial, sans-serif" font-size="20" fill="#1F4D33">Learning frontend properly. Shipping small, useful tools.</text>
+</svg>
